@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>babylog 개인정보처리방침</title>
 <!--
-  원본: babylog 저장소 docs/store/privacy.html → ppongkkong.github.io/babylog/privacy.html 로 복사해 올린다.
+  원본(의료 기능을 뺀 Play 빌드 기준, ADR-27): babylog 저장소 docs/store/privacy.html → ppongkkong.github.io/babylog/privacy.html 로 복사해 올린다.
   Android 0.8.0(가족 동기화 없는 빌드, -PnoSync) 기준. 동기화를 넣는 업데이트 전에
   docs/store/privacy-policy.md 의 동기화 항목(위탁·국외 이전·보관 기간)을 확정해 이 페이지를 바꾼다.
 -->
@@ -30,7 +30,7 @@
 
 <section id="ko">
 <h1>babylog 개인정보처리방침</h1>
-<p class="meta">개발자: 뽕꽁(ppongkkong) · 시행일: 2026년 11월 4일</p>
+<p class="meta">개발자: 뽕꽁(ppongkkong) · 시행일: 2026년 11월 7일</p>
 
 <h2>1. 한 줄 요약</h2>
 <p>babylog(이하 "앱")에 적은 육아 기록은 <b>휴대폰 안에만 저장되고, 개발자에게 전송되지 않습니다.</b> 회원가입과 로그인이 없습니다.</p>
@@ -38,8 +38,8 @@
 <h2>2. 휴대폰에 저장하는 정보</h2>
 <table>
   <tr><th>구분</th><th>항목</th><th>쓰는 곳</th></tr>
-  <tr><td>육아 기록</td><td>수유(모유·분유·유축)의 시각·양·쪽, 이유식(먹은 재료·처음 여부·주요 알레르기 식품 분류·먹은 양·반응 메모), 수면 시작·종료, 기저귀, 체온과 잰 부위, 투약(약 이름·용량·경로), 터미타임, 발달 이정표, 예방접종, 메모</td><td>기록·이력·통계·안내 표시</td></tr>
-  <tr><td>아기 정보</td><td>이름(태명), 생일 또는 출산 예정일, 사진(선택)</td><td>생후 일수 계산, 발달·접종 일정, 화면 표시</td></tr>
+  <tr><td>육아 기록</td><td>수유(모유·분유·유축)의 시각·양·쪽, 이유식(먹은 재료·처음 여부·주요 알레르기 식품 분류·먹은 양·반응 메모), 수면 시작·종료, 기저귀, 체온과 잰 부위, 터미타임, 발달 이정표, 메모. 다른 기기에서 내보낸 파일을 가져오면 그 안의 투약·예방접종 기록도 함께 저장됩니다</td><td>기록·이력·통계·안내 표시</td></tr>
+  <tr><td>아기 정보</td><td>이름(태명), 생일 또는 출산 예정일, 사진(선택)</td><td>생후 일수 계산, 발달 이정표, 화면 표시</td></tr>
   <tr><td>기록하는 사람</td><td>엄마·아빠 등 역할(선택)</td><td>화면 표시</td></tr>
   <tr><td>앱 설정</td><td>알림 켜짐 여부·시각 등</td><td>알림</td></tr>
   <tr><td>기기 내부 값</td><td>앱이 만든 무작위 기기 식별자, 기록 시각의 시간대, 오류 기록, 기록을 마치기까지 걸린 시간</td><td>기록 순서 정렬, 날짜 계산, 앱 품질 확인</td></tr>
@@ -56,7 +56,7 @@
 <h2>4. 권한</h2>
 <table>
   <tr><th>권한</th><th>왜 필요한가</th></tr>
-  <tr><td>알림</td><td>하루 요약과 예방접종·검진 일정 알림. 거절해도 기록은 됩니다</td></tr>
+  <tr><td>알림</td><td>하루 요약 알림. 거절해도 기록은 됩니다</td></tr>
   <tr><td>인터넷</td><td>위 3항의 Google ML Kit 진단 정보. 육아 기록은 보내지 않습니다</td></tr>
 </table>
 <p>사진은 시스템 사진 선택기로 사용자가 고른 한 장만 받으며, 사진첩 전체 접근 권한을 요청하지 않습니다.</p>
@@ -65,7 +65,7 @@
 <p>기록은 앱을 지울 때까지 휴대폰에 남고, 앱을 지우면 함께 삭제됩니다. 개별 기록은 이력 화면에서 되돌릴(삭제할) 수 있습니다. 개발자가 보관하는 정보가 없으므로 따로 삭제를 요청할 정보도 없습니다.</p>
 
 <h2>6. 건강 정보에 관한 안내</h2>
-<p>앱의 발달·접종·패턴 안내는 질병관리청, 국민건강보험공단, 미국소아과학회(AAP), 미국 질병통제예방센터(CDC), 세계보건기구(WHO), 영국 NHS 등 공식 기관의 일반 안내를 기록 옆에 보여 주는 것이며, <b>진단이나 진료를 대신하지 않습니다.</b> 아기가 숨쉬기 힘들어하거나, 깨워도 잘 깨지 않거나, 처져서 먹지 못하면 기록과 상관없이 바로 119나 응급실로 가세요.</p>
+<p>앱의 발달 이정표는 미국 질병통제예방센터(CDC), 세계보건기구(WHO) 등 공식 기관의 일반 안내를 보여 주는 것이며, <b>진단이나 진료를 대신하지 않습니다.</b> 아기가 숨쉬기 힘들어하거나, 깨워도 잘 깨지 않거나, 처져서 먹지 못하면 기록과 상관없이 바로 119나 응급실로 가세요.</p>
 
 <h2>7. 아동의 정보</h2>
 <p>앱은 보호자(성인)가 쓰는 앱입니다. 아기에 관한 기록은 보호자가 입력하며, 2항과 같이 휴대폰 안에만 저장됩니다.</p>
@@ -81,13 +81,13 @@
 
 <section id="en" lang="en">
 <h1>babylog Privacy Policy</h1>
-<p class="meta">Developer: ppongkkong · Effective date: November 4, 2026</p>
+<p class="meta">Developer: ppongkkong · Effective date: November 7, 2026</p>
 
 <h2>1. Summary</h2>
 <p>The baby care records you enter in babylog (the "App") are stored <b>only on your phone and are never sent to the developer.</b> There is no sign-up or login.</p>
 
 <h2>2. Data stored on your phone</h2>
-<p>Feeding (breast, bottle, pumping, solid food including ingredients, first-try flag, major food allergen category, amount eaten and reaction notes), sleep, diapers, temperature and how it was measured, medication (name, dose, route), tummy time, milestones, vaccinations and notes; the baby's name, birth or due date and an optional photo; an optional caregiver role; notification settings; and internal values (a random device identifier, time zone, error logs, and how long it took to finish a record). The developer never receives this data. The App has no advertising or analytics tools and does not collect your name, email, phone number, location, contacts or advertising ID. App data is excluded from Google backup and device transfer, so please keep an export file to protect your records.</p>
+<p>Feeding (breast, bottle, pumping, solid food including ingredients, first-try flag, major food allergen category, amount eaten and reaction notes), sleep, diapers, temperature and how it was measured, tummy time, milestones and notes (medication and vaccination records too, if they are in a file you import from another device); the baby's name, birth or due date and an optional photo; an optional caregiver role; notification settings; and internal values (a random device identifier, time zone, error logs, and how long it took to finish a record). The developer never receives this data. The App has no advertising or analytics tools and does not collect your name, email, phone number, location, contacts or advertising ID. App data is excluded from Google backup and device transfer, so please keep an export file to protect your records.</p>
 
 <h2>3. When data leaves your phone</h2>
 <ul>
@@ -97,7 +97,7 @@
 
 <h2>4. Permissions</h2>
 <ul>
-  <li>Notifications: daily summary and vaccination/check-up reminders. Recording works without it.</li>
+  <li>Notifications: daily summary. Recording works without it.</li>
   <li>Internet: only for the ML Kit diagnostic data in section 3. Baby care records are not sent.</li>
 </ul>
 <p>Photos are picked one at a time with the system photo picker; the App does not request access to your photo library.</p>
@@ -106,7 +106,7 @@
 <p>Records stay on your phone until you uninstall the App, which deletes them. You can delete individual records from the history screen. The developer keeps no data about you, so there is nothing to request for deletion.</p>
 
 <h2>6. Health information</h2>
-<p>The App shows general guidance from official bodies next to your records. It <b>does not diagnose or replace medical care.</b> If your baby has trouble breathing, is hard to wake, or is too weak to feed, seek emergency care right away.</p>
+<p>The App shows developmental milestones from official bodies as general information. It <b>does not diagnose or replace medical care.</b> If your baby has trouble breathing, is hard to wake, or is too weak to feed, seek emergency care right away.</p>
 
 <h2>7. Children</h2>
 <p>The App is used by parents and caregivers (adults). Records about the baby are entered by the caregiver and stay on the phone as described above.</p>
