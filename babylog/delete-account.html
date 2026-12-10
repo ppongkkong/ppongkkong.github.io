@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>babylog 계정 삭제 안내</title>
+<!--
+  원본: babylog 저장소 docs/store/delete-account.html → ppongkkong.github.io/babylog/delete-account.html.
+  Play Console → 앱 콘텐츠 → 데이터 보안 → "계정 삭제 URL" 에 이 주소를 넣는다 (2026-12-10, 가족 동기화를 Play 판에 켜며).
+  삭제 범위는 ADR-25, 앱 문구는 FamilySyncDialog.kt DELETE_ACCOUNT_NOTICE 와 같게.
+-->
+<style>
+  :root { --bg: #f7f4ee; --fg: #222; --sub: #666; --line: #ddd6c8; --accent: #2f6b5a; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #161917; --fg: #e8ebe6; --sub: #a3aba5; --line: #2e3430; --accent: #7fc4ae; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.7 -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; color: var(--accent); }
+  p, li { margin: 6px 0; }
+  .meta { color: var(--sub); font-size: 14px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<nav class="meta"><a href="#ko">한국어</a> · <a href="#en">English</a></nav>
+
+<section id="ko">
+<h1>babylog 계정 삭제 안내</h1>
+<p class="meta">앱: babylog - 3초 육아 기록 · 개발자: 뽕꽁(ppongkkong)</p>
+
+<p>babylog 는 회원가입이 없습니다. 서버 계정은 <b>가족 동기화를 켰을 때만</b> 만들어집니다. 가족 동기화를 켠 적이 없다면 서버에 지울 정보가 없습니다 — 기록은 휴대폰 안에만 있고 앱을 지우면 함께 삭제됩니다.</p>
+
+<h2>1. 앱에서 삭제하기 (바로 처리)</h2>
+<ol>
+  <li>babylog 앱을 열고 <b>더보기 → 가족 동기화</b>로 갑니다</li>
+  <li>맨 아래 <b>서버의 계정 삭제</b>를 누릅니다 (동기화를 끈 뒤에도 보입니다)</li>
+  <li>안내를 읽고 <b>계정 삭제</b>를 누르면 즉시 삭제됩니다</li>
+</ol>
+
+<h2>2. 앱을 쓸 수 없을 때 — 이메일로 요청</h2>
+<p><a href="mailto:wookong2023@gmail.com?subject=babylog%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">wookong2023@gmail.com</a> 으로 제목 "babylog 계정 삭제 요청"과 함께 다음을 보내 주세요.</p>
+<ul>
+  <li>가족 동기화에 연결한 SNS 계정의 회사(Google·네이버 등)와 그 이메일 주소 — 연결한 계정과 같은 주소에서 보내 주시면 본인 확인이 빠릅니다</li>
+</ul>
+<p>확인 후 7일 안에 아래와 같이 삭제하고 회신합니다. SNS 계정을 연결하지 않은 계정은 휴대폰 밖에서 본인을 확인할 방법이 없어 이메일로는 삭제할 수 없습니다. 이 경우 함께 쓰던 가족이 앱에서 자기 계정을 삭제하면, 마지막 가족이 지울 때 그 아기의 기록이 서버에서 모두 삭제됩니다.</p>
+
+<h2>3. 삭제되는 것과 남는 것</h2>
+<ul>
+  <li><b>즉시 삭제</b>: 서버의 계정, 연결한 SNS 계정 정보(식별자·이메일·이름), 가족 구성원 자격</li>
+  <li><b>즉시 삭제</b>: 혼자 쓰던 아기의 서버 기록 전부(육아 기록, 아기 이름·생일 등)</li>
+  <li><b>남는 것</b>: 함께 보는 가족이 있는 아기의 기록은 그 가족이 계속 볼 수 있도록 남고, 내 계정과의 연결만 삭제됩니다. 가족 모두가 계정을 지우면 그 기록도 삭제됩니다</li>
+  <li><b>휴대폰</b>: 내 휴대폰 안의 기록은 지워지지 않습니다. 앱을 지우면 함께 삭제되며, 다운로드/babylog 폴더의 자동 백업 파일은 따로 지워 주세요</li>
+  <li>개발자는 서버 정보의 별도 백업을 보관하지 않습니다</li>
+</ul>
+<p>자세한 내용: <a href="privacy.html">개인정보처리방침</a></p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Delete your babylog account</h1>
+<p class="meta">App: babylog - 3초 육아 기록 · Developer: ppongkkong</p>
+<p>babylog has no sign-up. A server account exists <b>only if you turned on Family sync</b>. If you never did, there is nothing on the server — your records are only on your phone and are removed when you uninstall the App.</p>
+
+<h2>1. In the App (immediate)</h2>
+<ol>
+  <li>Open babylog → <b>More → Family sync</b></li>
+  <li>Tap <b>Delete server account</b> at the bottom (also shown after sync is turned off)</li>
+  <li>Confirm with <b>Delete account</b></li>
+</ol>
+
+<h2>2. If you cannot use the App — request by email</h2>
+<p>Email <a href="mailto:wookong2023@gmail.com?subject=babylog%20account%20deletion">wookong2023@gmail.com</a> with the subject "babylog account deletion" and the provider (Google, Naver, etc.) and email address of the social account you linked to Family sync, ideally sent from that address. We delete the data below within 7 days and reply. Accounts without a linked social account cannot be verified outside the phone, so they can only be deleted in the App; when the last family member deletes their account, that baby's records are removed from the server.</p>
+
+<h2>3. What is deleted and what is kept</h2>
+<ul>
+  <li><b>Deleted immediately</b>: your server account, linked social account data (identifier, email, name) and family membership</li>
+  <li><b>Deleted immediately</b>: all server records of a baby only you used</li>
+  <li><b>Kept</b>: records of a baby shared with family stay for that family; only the link to your account is removed. They are deleted when every family member deletes their account</li>
+  <li><b>Your phone</b>: records on your phone are not deleted; uninstalling the App removes them, and auto backup files in Download/babylog can be deleted separately</li>
+  <li>The developer keeps no separate backup of server data</li>
+</ul>
+<p>Details: <a href="privacy.html">Privacy Policy</a></p>
+</section>
+</main>
+</body>
+</html>
