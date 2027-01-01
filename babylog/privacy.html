@@ -8,6 +8,7 @@
   원본: babylog 저장소 docs/store/privacy.html → ppongkkong.github.io/babylog/privacy.html 로 복사해 올린다.
   주소의 /babylog/ 는 앱(PRIVACY_URL)·Play 콘솔에 등록돼 있어 앱 이름을 바꿔도 그대로 둔다.
   2027-01-01 판: 출산 예정일(교정 나이, ADR-41)도 내보내기·동기화에 들어간다고 적음.
+  2027-01-01 판 덧붙임(같은 날, 시행일 그대로): 2항 육아 기록에 목욕·산책(ADR-44 새 기록 종류)을 더함.
   2026-12-31 판: 앱 이름 BabyKok, 말로 기록(마이크), 수유텀 알림, 자동 백업 폴더 이름, 권한 표 보완 —
   Android 0.11.0 vc22 기준. 2026-12-10 판: Play 판(-PnoMedical)에 가족 동기화를 켠 빌드(0.9.8 vc19 이후).
   앱의 동의 문구(FamilySyncDialog.kt SYNC_CONSENT)와 4·5항이 어긋나지 않게 같이 고친다.
@@ -42,7 +43,7 @@
 <h2>2. 휴대폰에 저장하는 정보</h2>
 <table>
   <tr><th>구분</th><th>항목</th><th>쓰는 곳</th></tr>
-  <tr><td>육아 기록</td><td>수유(모유·분유·유축)의 시각·양·쪽, 이유식(먹은 재료·처음 여부·주요 알레르기 식품 분류·먹은 양·반응 메모), 수면 시작·종료, 기저귀, 체온과 잰 부위, 몸무게, 터미타임, 발달 이정표, 메모. 다른 기기에서 가져온 파일이나 가족 동기화로 받은 기록에 투약·예방접종·성장 기록이 있으면 그것도 함께 저장됩니다</td><td>기록·이력·통계·안내 표시</td></tr>
+  <tr><td>육아 기록</td><td>수유(모유·분유·유축)의 시각·양·쪽, 이유식(먹은 재료·처음 여부·주요 알레르기 식품 분류·먹은 양·반응 메모), 수면 시작·종료, 기저귀, 체온과 잰 부위, 몸무게, 터미타임, 목욕, 산책(시작·종료), 발달 이정표, 메모. 다른 기기에서 가져온 파일이나 가족 동기화로 받은 기록에 투약·예방접종·성장 기록이 있으면 그것도 함께 저장됩니다</td><td>기록·이력·통계·안내 표시</td></tr>
   <tr><td>아기 정보</td><td>이름(태명), 생일 또는 출산 예정일, 사진(선택)</td><td>생후 일수·교정 나이 계산, 발달 이정표, 화면 표시</td></tr>
   <tr><td>기록하는 사람</td><td>엄마·아빠 등 역할(선택)</td><td>화면 표시</td></tr>
   <tr><td>앱 설정</td><td>알림 켜짐 여부·시각, 직접 정한 수유텀 간격, 화면 구성(숨긴 1탭 버튼) 등</td><td>알림, 화면 표시</td></tr>
@@ -135,7 +136,7 @@
 <p>The baby care records you enter in BabyKok (the "App") are stored <b>on your phone and are not sent anywhere unless you turn on "Family sync".</b> If you turn it on (optional, with separate consent), your records are stored on the BabyKok server and shared with the family members you invite. There is no sign-up. Your voice in "Voice record" is turned into text on the phone and is never stored or sent.</p>
 
 <h2>2. Data stored on your phone</h2>
-<p>Feeding (breast, bottle, pumping, solid food including ingredients, first-try flag, major food allergen category, amount eaten and reaction notes), sleep, diapers, temperature and how it was measured, weight, tummy time, milestones and notes (plus medication, vaccination and growth records if they arrive in an imported file or through family sync); the baby's name, birth or due date and an optional photo; an optional caregiver role; settings such as notifications, the feeding interval you set, and hidden buttons; and internal values (a random device identifier, time zone, error logs, and how long it took to finish a record). The App has no advertising or analytics tools and does not collect your name, phone number, location, contacts or advertising ID. Email is received only if you link a social account (section 4).</p>
+<p>Feeding (breast, bottle, pumping, solid food including ingredients, first-try flag, major food allergen category, amount eaten and reaction notes), sleep, diapers, temperature and how it was measured, weight, tummy time, baths, walks (start and end), milestones and notes (plus medication, vaccination and growth records if they arrive in an imported file or through family sync); the baby's name, birth or due date and an optional photo; an optional caregiver role; settings such as notifications, the feeding interval you set, and hidden buttons; and internal values (a random device identifier, time zone, error logs, and how long it took to finish a record). The App has no advertising or analytics tools and does not collect your name, phone number, location, contacts or advertising ID. Email is received only if you link a social account (section 4).</p>
 <p>App data is excluded from Google backup and device transfer. Instead, the App's <b>auto backup</b> (on by default) saves all records once a day as a file in the phone's <b>Download/BabyKok</b> folder (Download/babylog before December 31, 2026) and keeps the latest 14 days. These files stay on the phone and are never sent to the developer; other apps can read them only when you pick the file yourself. They remain after you uninstall the App, so you can restore them with "Import". You can turn auto backup off in the More screen.</p>
 
 <h2>3. When data leaves your phone (only when you do it)</h2>
